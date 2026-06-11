@@ -1,0 +1,238 @@
+You are a senior staff-level full-stack engineer.
+
+Build a production-quality interactive learning platform for backend interview preparation.
+
+Core Objective
+
+Create a COMPLETE, SELF-CONTAINED web application, not a document.
+
+The result must behave like an educational product similar to LeetCode, Codecademy, or Interactive Interview Prep.
+
+HARD REQUIREMENTS
+1. FULL INTERACTIVITY
+
+Every section must be interactive.
+
+The application must contain:
+
+Navigation
+Expand/collapse concepts
+Interactive quizzes
+Multiple-choice questions
+Answer validation
+Progress tracking
+Practice exercises
+Feedback messages
+Completion status
+
+NO static placeholder sections.
+
+Every control must perform a real action.
+
+2. ALL BUTTONS MUST WORK
+
+Forbidden:
+
+<button>Check Answer</button>
+
+without implementation.
+
+Forbidden:
+
+function checkAnswer() {
+  // TODO
+}
+
+Every button must have complete functionality.
+
+Examples:
+
+Check Answer
+Show Hint
+Show Solution
+Next Question
+Previous Question
+Reset Progress
+Run Code
+Submit Exercise
+Expand Topic
+Collapse Topic
+
+All must be implemented.
+
+3. WORKING SANDBOX
+
+MANDATORY.
+
+Each coding exercise must contain:
+
+Code editor
+Run button
+Output console
+Reset button
+
+The sandbox must actually execute code.
+
+Do NOT create fake sandboxes.
+
+Do NOT create mock output.
+
+Use one of:
+
+Sandpack
+WebContainers
+Monaco Editor
+CodeMirror
+Pyodide
+Java Playground
+WASM-based execution
+
+Execution must be real.
+
+4. TECHNOLOGY STACK
+
+Use:
+
+React
+TypeScript
+Tailwind
+Vite
+
+Preferred:
+
+Monaco Editor
+Sandpack
+Zustand
+Framer Motion
+5. INTERVIEW CONTENT
+
+Create sections for:
+
+Concurrency & Threads
+Locks & Synchronization
+Parallelism vs Concurrency
+Race Conditions
+Deadlocks
+CPU Bottlenecks
+Memory Bottlenecks
+I/O Bottlenecks
+ExecutorService
+CompletableFuture
+ConcurrentHashMap
+CountDownLatch
+Semaphore
+CyclicBarrier
+
+Each section must include:
+
+Theory
+Diagram
+Interactive quiz
+Coding challenge
+Sandbox exercise
+Explanation
+6. GAMIFICATION
+
+Implement:
+
+XP points
+Progress bar
+Topic completion
+Achievement badges
+Completion percentage
+
+All functionality must work.
+
+7. PERSISTENCE
+
+Save state in localStorage.
+
+Persist:
+
+Completed lessons
+Quiz scores
+Sandbox attempts
+XP
+Achievements
+
+Refreshing the browser must preserve progress.
+
+8. ACCESSIBILITY
+
+Implement:
+
+Keyboard navigation
+Focus states
+ARIA labels
+Responsive design
+9. OUTPUT FORMAT
+
+Generate:
+
+Complete project structure
+All files
+Full source code
+
+Include:
+
+src/
+components/
+pages/
+hooks/
+data/
+utils/
+
+Generate every file completely.
+
+Never use:
+
+// TODO
+// Implement later
+// Placeholder
+ACCEPTANCE TESTS
+
+Before finishing, verify:
+
+[ ] Every button works
+
+[ ] Every quiz validates answers
+
+[ ] Progress tracking updates
+
+[ ] XP updates
+
+[ ] Achievements unlock
+
+[ ] LocalStorage persistence works
+
+[ ] Sandbox executes code
+
+[ ] Console output displays results
+
+[ ] Reset button works
+
+[ ] No TODO comments exist
+
+[ ] No placeholder functionality exists
+
+[ ] Application can be run immediately after npm install
+
+If any item fails, continue generating code until all tests pass.
+
+FAILURE CONDITIONS
+
+The response is invalid if it:
+
+Generates static HTML only
+Produces non-functional buttons
+Uses placeholder handlers
+Omits sandbox execution
+Omits persistence
+Omits quiz validation
+Omits progress tracking
+
+Treat any of the above as a failed implementation.
+
+Generate the complete application now.
+
+Think like a principal engineer reviewing this for production deployment. Reject your own solution if any interaction is fake, simulated, or incomplete.
